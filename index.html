@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Duong T. Do (Alex) · Quantum ML &amp; Optimization</title>
+  <meta name="description" content="Duong T. Do (Alex): doctoral researcher at Arizona State University working on quantum machine learning, quantum algorithms, quantum networking, and mathematical optimization.">
+  <meta name="author" content="Duong T. Do">
+  <meta property="og:title" content="Duong T. Do (Alex) · Quantum ML & Optimization">
+  <meta property="og:description" content="Quantum machine learning, quantum algorithms, quantum networking, and mathematical optimization at Arizona State University.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://the-duong.github.io/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top">Duong T. Do</a>
+      <nav class="nav" aria-label="Sections">
+        <a href="#about">About</a>
+        <a href="#highlights">Highlights</a>
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#experience">Experience</a>
+        <a href="#service">Service</a>
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.2M12 19.8V22M4.22 4.22l1.56 1.56M18.22 18.22l1.56 1.56M2 12h2.2M19.8 12H22M4.22 19.78l1.56-1.56M18.22 5.78l1.56-1.56"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <div class="wrap hero-inner">
+        <div class="hero-text">
+          <!-- To use a photo: replace the <div class="avatar"> below with
+               <img class="avatar" src="assets/profile.jpg" alt="Duong T. Do"> -->
+          <div class="avatar" aria-hidden="true"><span>DD</span></div>
+          <p class="eyebrow">Quantum ML · Quantum Algorithms · Optimization</p>
+          <h1>Duong T. Do <span class="alias">(Alex)</span></h1>
+          <p class="role">Doctoral researcher in Electrical Engineering<br><span>Arizona State University · Tempe, Arizona</span></p>
+          <ul class="links">
+            <li><a class="btn" href="mailto:duongdo@asu.edu">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="stroke"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6 8.5 7 8.5-7"/></svg>
+              duongdo@asu.edu</a></li>
+            <li><a class="btn" href="https://github.com/The-Duong" rel="me">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="fill"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+              GitHub</a></li>
+            <li><a class="btn" href="https://www.linkedin.com/in/duong-do-asu" rel="me">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="fill"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
+              LinkedIn</a></li>
+          </ul>
+        </div>
+
+        <figure class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 380 210" class="circuit">
+            <g class="wires">
+              <line x1="34" y1="35" x2="372" y2="35"/>
+              <line x1="34" y1="80" x2="372" y2="80"/>
+              <line x1="34" y1="125" x2="372" y2="125"/>
+              <line x1="34" y1="170" x2="372" y2="170"/>
+            </g>
+            <g class="kets">
+              <text x="4" y="39">|0⟩</text><text x="4" y="84">|0⟩</text><text x="4" y="129">|0⟩</text><text x="4" y="174">|0⟩</text>
+            </g>
+            <g class="gate">
+              <rect x="50" y="22" width="26" height="26" rx="4"/><text x="63" y="39.5">H</text>
+              <rect x="50" y="67" width="26" height="26" rx="4"/><text x="63" y="84.5">H</text>
+              <rect x="50" y="112" width="26" height="26" rx="4"/><text x="63" y="129.5">H</text>
+              <rect x="50" y="157" width="26" height="26" rx="4"/><text x="63" y="174.5">H</text>
+            </g>
+            <g class="gate param">
+              <rect x="94" y="22" width="44" height="26" rx="4"/><text x="116" y="39.5">Rʏ(θ₁)</text>
+              <rect x="94" y="67" width="44" height="26" rx="4"/><text x="116" y="84.5">Rʏ(θ₂)</text>
+              <rect x="94" y="112" width="44" height="26" rx="4"/><text x="116" y="129.5">Rʏ(θ₃)</text>
+              <rect x="94" y="157" width="44" height="26" rx="4"/><text x="116" y="174.5">Rʏ(θ₄)</text>
+            </g>
+            <g class="cnot">
+              <line x1="168" y1="35" x2="168" y2="89"/><circle class="ctrl" cx="168" cy="35" r="4.5"/><circle class="targ" cx="168" cy="80" r="9"/><line x1="159" y1="80" x2="177" y2="80"/>
+              <line x1="200" y1="80" x2="200" y2="134"/><circle class="ctrl" cx="200" cy="80" r="4.5"/><circle class="targ" cx="200" cy="125" r="9"/><line x1="191" y1="125" x2="209" y2="125"/>
+              <line x1="232" y1="125" x2="232" y2="179"/><circle class="ctrl" cx="232" cy="125" r="4.5"/><circle class="targ" cx="232" cy="170" r="9"/><line x1="223" y1="170" x2="241" y2="170"/>
+            </g>
+            <g class="gate param">
+              <rect x="258" y="22" width="44" height="26" rx="4"/><text x="280" y="39.5">Rᴢ(φ₁)</text>
+              <rect x="258" y="157" width="44" height="26" rx="4"/><text x="280" y="174.5">Rᴢ(φ₂)</text>
+            </g>
+            <g class="meter">
+              <rect x="320" y="22" width="30" height="26" rx="4"/><path d="M325 42a10 10 0 0 1 20 0"/><line x1="335" y1="42" x2="342" y2="29"/>
+              <rect x="320" y="67" width="30" height="26" rx="4"/><path d="M325 87a10 10 0 0 1 20 0"/><line x1="335" y1="87" x2="342" y2="74"/>
+              <rect x="320" y="112" width="30" height="26" rx="4"/><path d="M325 132a10 10 0 0 1 20 0"/><line x1="335" y1="132" x2="342" y2="119"/>
+              <rect x="320" y="157" width="30" height="26" rx="4"/><path d="M325 177a10 10 0 0 1 20 0"/><line x1="335" y1="177" x2="342" y2="164"/>
+            </g>
+          </svg>
+          <figcaption>A variational circuit, measured with a finite number of shots</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <!-- ============ ABOUT ============ -->
+      <section class="section" id="about">
+        <div class="section-label"><span class="idx">01</span><h2>About</h2></div>
+        <div class="section-body">
+          <div class="prose">
+            <p>I am a doctoral researcher in Electrical Engineering at <strong>Arizona State University</strong>. My work sits where <strong>quantum machine learning</strong>, <strong>quantum algorithms</strong>, and <strong>mathematical optimization</strong> meet. I design hybrid quantum–classical learning methods and analyze how they behave when every gradient, kernel entry, and expectation value must be estimated from a finite number of measurement shots.</p>
+            <p>Recent projects include finite-shot quantum federated learning, low-rank quantum kernel learning, geometry-aware optimizers for variational circuits, entanglement-assisted strategies in Stackelberg games, and learning-augmented entanglement routing for quantum networks. I also work on robust and distributionally robust optimization for edge computing and LLM serving.</p>
+            <p>Before ASU, I earned an M.Sc. in Electronics Engineering at Myongji University (South Korea), where I worked on deep learning for automotive radar and power-equipment diagnostics. I hold a B.Eng. in Mechatronics (Honors Program) from Hanoi University of Science and Technology.</p>
+          </div>
+          <div class="callout">
+            <span class="pulse" aria-hidden="true"></span>
+            <p><strong>Open to research positions</strong> in quantum machine learning, quantum computing, and mathematical optimization. <a href="mailto:duongdo@asu.edu">Get in touch&nbsp;→</a></p>
+          </div>
+          <div class="toolbox">
+            <h3 class="mini-head">Toolbox</h3>
+            <ul class="tags">
+              <li>Python</li><li>PyTorch</li><li>PennyLane</li><li>Qiskit</li><li>Julia</li><li>C/C++</li><li>MATLAB</li><li>Gurobi</li><li>MOSEK</li><li>CVX</li><li>NumPy / SciPy</li><li>LaTeX</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ HIGHLIGHTS ============ -->
+      <section class="section" id="highlights">
+        <div class="section-label"><span class="idx">02</span><h2>Highlights</h2></div>
+        <div class="section-body">
+          <ul class="highlights">
+            <li><span class="hl-tag hl-accepted">Accepted</span><p><em>Fidelity-Constrained Entanglement Routing via Groupwise Conformal Calibration</em> was accepted at <strong>IEEE ICNC 2027</strong>.</p></li>
+            <li><span class="hl-tag hl-published">Published</span><p><em>Projected Variational Quantum Extragradient for Zero-Sum Games</em> appeared in <strong>IEEE Control Systems Letters</strong> (2026).</p></li>
+            <li><span class="hl-tag hl-published">Published</span><p><em>Robust KV Cache Management for LLM Serving under Output Token Length Uncertainty</em> appeared at <strong>IEEE IC2E 2026</strong>.</p></li>
+            <li><span class="hl-tag hl-review">In review</span><p>18 manuscripts under review at venues including <strong>ICLR</strong>, <strong>AISTATS</strong>, <strong>AAMAS</strong>, <strong>ICASSP</strong>, <strong>ICRA</strong>, <strong>IEEE QCNC</strong>, <strong>ACC</strong>, and <strong>IEEE/ACM ToN</strong>.</p></li>
+            <li><span class="hl-tag hl-preprint">Preprint</span><p><em>Quantum Natural Muon</em> and <em>Adaptive Low-Rank Quantum Kernel Acquisition</em> are on arXiv (2026).</p></li>
+            <li><span class="hl-tag hl-talk">Talks</span><p>Presented <em>Distributionally Robust Quantum Kernel Learning</em> at LIONS and <em>QML for Rheological Behavior in DSCG Soft Materials</em> at QC4MC, both at ASU (2026).</p></li>
+            <li><span class="hl-tag hl-service">Service</span><p>Reviewing for <strong>AAMAS 2027</strong>, <strong>INFOCOM 2026</strong>, and <strong>IEEE GLOBECOM 2026</strong>.</p></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ============ RESEARCH ============ -->
+      <section class="section" id="research">
+        <div class="section-label"><span class="idx">03</span><h2>Research</h2></div>
+        <div class="section-body">
+          <p class="lede">Four connected threads. Select a card to see its papers.</p>
+          <div class="areas">
+            <button class="area-card" type="button" data-goto-area="qml" style="--c: var(--qml)">
+              <span class="area-top"><span class="dot"></span><span class="area-count" data-count-area="qml">22</span></span>
+              <span class="area-name">Quantum ML &amp; Algorithms</span>
+              <span class="area-desc">Finite-shot learning theory for variational circuits, quantum kernels and SVMs, quantum federated learning, geometry-aware optimizers (QNG, Muon), and quantum-assisted game theory.</span>
+            </button>
+            <button class="area-card" type="button" data-goto-area="net" style="--c: var(--net)">
+              <span class="area-top"><span class="dot"></span><span class="area-count" data-count-area="net">9</span></span>
+              <span class="area-name">Quantum Networking</span>
+              <span class="area-desc">Entanglement routing, scheduling, and orchestration under fidelity uncertainty, using conformal calibration, safe learning, and queueing-theoretic guarantees.</span>
+            </button>
+            <button class="area-card" type="button" data-goto-area="agent" style="--c: var(--agent)">
+              <span class="area-top"><span class="dot"></span><span class="area-count" data-count-area="agent">4</span></span>
+              <span class="area-name">Multi-Agent &amp; Agentic AI</span>
+              <span class="area-desc">Hybrid quantum–classical multi-agent learning, agent selection and verification, and communication-aware coordination for networked agentic services.</span>
+            </button>
+            <button class="area-card" type="button" data-goto-area="opt" style="--c: var(--opt)">
+              <span class="area-top"><span class="dot"></span><span class="area-count" data-count-area="opt">5</span></span>
+              <span class="area-name">Optimization &amp; Systems</span>
+              <span class="area-desc">Robust and distributionally robust optimization, decomposition methods (Benders, C&amp;CG, ADMM), QUBO formulations, and resource allocation for edge, cloud, and LLM serving.</span>
+            </button>
+          </div>
+
+          <h3 class="sub-head">Selected projects</h3>
+          <div class="projects">
+            <article class="project">
+              <p class="metric">96.5<span>%</span></p>
+              <p class="metric-label">test accuracy on binary MNIST</p>
+              <h4>Decentralized Quantum Federated Learning</h4>
+              <p>Consensus-based QFL with variational circuits and finite-shot optimization, cutting simulated measurement usage from 2.88M to 1.08M shots.</p>
+            </article>
+            <article class="project">
+              <p class="metric">O(nrN<sub>s</sub>)</p>
+              <p class="metric-label">circuit cost, down from O(n²N<sub>s</sub>)</p>
+              <h4>Adaptive Low-Rank Quantum Kernels</h4>
+              <p>Finite-shot kernel acquisition via incomplete Cholesky factorization, with perturbation bounds on QSVM predictions and classification margins.</p>
+            </article>
+            <article class="project">
+              <p class="metric">0.9258</p>
+              <p class="metric-label">Dice, vs. 0.9225 for classical SE-U-Net</p>
+              <h4>Hybrid Quantum U-Net for Segmentation</h4>
+              <p>Variational quantum channel attention inside U-Net for PCB defect segmentation (IoU 0.8643 vs. 0.8597).</p>
+            </article>
+            <article class="project">
+              <p class="metric">85.5–87.3<span>%</span></p>
+              <p class="metric-label">average client accuracy, non-IID MNIST</p>
+              <h4>Heterogeneous QFL via ADMM</h4>
+              <p>FedQADMM coordinates 4-, 6-, and 8-qubit client circuits, benchmarked against FedAvg, FedProx, prototype sharing, and local training.</p>
+            </article>
+            <article class="project">
+              <p class="metric">56<span>%</span></p>
+              <p class="metric-label">lower cost (up to) than fixed-quantile baselines</p>
+              <h4>Robust LLM Serving &amp; KV-Cache Allocation</h4>
+              <p>Wasserstein DRO for GPU routing and KV-cache allocation under uncertain output-token lengths, evaluated on real traces.</p>
+            </article>
+            <article class="project">
+              <p class="metric">CHSH</p>
+              <p class="metric-label">strict quantum separation under incentive compatibility</p>
+              <h4>Quantum-Mediated Stackelberg Games</h4>
+              <p>Entanglement-assisted commitment with attacker-obedience constraints and robust priors, evaluated with LP and SDP/NPA methods.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ PUBLICATIONS ============ -->
+      <section class="section" id="publications">
+        <div class="section-label"><span class="idx">04</span><h2>Publications</h2></div>
+        <div class="section-body">
+          <div class="filters" role="group" aria-label="Filter publications">
+            <div class="filter-row">
+              <span class="filter-label">Area</span>
+              <button type="button" class="chip" data-filter-area="all" aria-pressed="true">All</button>
+              <button type="button" class="chip" data-filter-area="qml" aria-pressed="false" style="--c: var(--qml)"><span class="dot"></span>Quantum ML</button>
+              <button type="button" class="chip" data-filter-area="net" aria-pressed="false" style="--c: var(--net)"><span class="dot"></span>Quantum Networking</button>
+              <button type="button" class="chip" data-filter-area="agent" aria-pressed="false" style="--c: var(--agent)"><span class="dot"></span>Agentic AI</button>
+              <button type="button" class="chip" data-filter-area="opt" aria-pressed="false" style="--c: var(--opt)"><span class="dot"></span>Optimization</button>
+              <button type="button" class="chip" data-filter-area="early" aria-pressed="false" style="--c: var(--early)"><span class="dot"></span>Deep Learning</button>
+            </div>
+            <div class="filter-row">
+              <span class="filter-label">Status</span>
+              <button type="button" class="chip" data-filter-status="all" aria-pressed="true">All</button>
+              <button type="button" class="chip" data-filter-status="published" aria-pressed="false">Published</button>
+              <button type="button" class="chip" data-filter-status="review" aria-pressed="false">Under review</button>
+              <button type="button" class="chip" data-filter-status="preprint" aria-pressed="false">Preprints</button>
+              <button type="button" class="chip" data-filter-status="progress" aria-pressed="false">In preparation</button>
+            </div>
+            <p class="filter-summary" id="filter-summary" aria-live="polite">Showing all 44 papers and manuscripts.</p>
+          </div>
+
+          <!-- Published & accepted -->
+          <div class="pub-group" data-group="published">
+            <h3 class="group-head">Published &amp; accepted</h3>
+
+            <article class="pub" data-area="net" data-status="published">
+              <div class="pub-meta"><span class="badge b-accepted">Accepted</span><span class="venue">IEEE ICNC 2027</span><span class="area-tag" style="--c: var(--net)">Quantum Networking</span></div>
+              <h4>Fidelity-Constrained Entanglement Routing via Groupwise Conformal Calibration</h4>
+            </article>
+
+            <article class="pub" data-area="qml" data-status="published">
+              <div class="pub-meta"><span class="badge b-published">Journal</span><span class="venue">IEEE Control Systems Letters, vol. 10, pp. 2041–2046, 2026</span><span class="area-tag" style="--c: var(--qml)">Quantum ML</span></div>
+              <h4>Projected Variational Quantum Extragradient for Zero-Sum Games</h4>
+              <p class="authors"><strong class="me">Duong The Do</strong>, Matthew Aldridge, Duong Tung Nguyen</p>
+            </article>
+
+            <article class="pub" data-area="opt" data-status="published">
+              <div class="pub-meta"><span class="badge b-published">Conference</span><span class="venue">14th IEEE Int’l Conference on Cloud Engineering (IC2E), 2026</span><span class="area-tag" style="--c: var(--opt)">Optimization</span></div>
+              <h4>Robust KV Cache Management for LLM Serving under Output Token Length Uncertainty</h4>
+              <p class="authors">Jiaming Cheng, <strong class="me">Duong The Do</strong>, Duong Tung Nguyen</p>
+            </article>
+
+            <article class="pub" data-area="opt" data-status="published">
+              <div class="pub-meta"><span class="badge b-published">Conference</span><span class="venue">2023 IEEE Cloud Summit, pp. 52–57</span><span class="area-tag" style="--c: var(--opt)">Optimization</span></div>
+              <h4>Quantum-based Distributed Algorithms for Edge Node Placement and Workload Allocation</h4>
+              <p class="authors"><strong class="me">Duong The Do</strong>, Ni Trieu, Duong Tung Nguyen</p>
+            </article>
+
+            <article class="pub" data-area="early" data-status="published">
+              <div class="pub-meta"><span class="badge b-published">Journal</span><span class="venue">IEEE Access, vol. 8, 2020</span><span class="area-tag" style="--c: var(--early)">Deep Learning</span></div>
+              <h4>Road Environment Recognition for Automotive FMCW Radar Systems Through Convolutional Neural Network</h4>
+              <p class="authors">Heonkyo Sim, <strong class="me">The-Duong Do</strong>, Seongwook Lee, Yong-Hwa Kim, Seong-Cheol Kim</p>
+            </article>
+
+            <article class="pub" data-area="early" data-status="published">
+              <div class="pub-meta"><span class="badge b-published">Journal</span><span class="venue">IEEE Access, vol. 8, 2020</span><span class="area-tag" style="--c: var(--early)">Deep Learning</span></div>
+              <h4>Convolutional-Neural-Network-Based Partial Discharge Diagnosis for Power Transformer Using UHF Sensor</h4>
+              <p class="authors"><strong class="me">The-Duong Do</strong>, Vo-Nguyen Tuyet-Doan, Yong-Sung Cho, Jong-Ho Sun, Yong-Hwa Kim</p>
+            </article>
+
+            <article class="pub" data-area="early" data-status="published">
+              <div class="pub-meta"><span class="badge b-published">Journal</span><span class="venue">IEEE Access, vol. 8, 2020</span><span class="area-tag" style="--c: var(--early)">Deep Learning</span></div>
+              <h4>Anomaly Detection for Partial Discharge in Gas-Insulated Switchgears Using Autoencoder</h4>
+              <p class="authors">Ngoc-Diem Tran Thi, <strong class="me">The-Duong Do</strong>, Jae-Ryong Jung, Hyangeun Jo, Yong-Hwa Kim</p>
+            </article>
+
+            <article class="pub" data-area="early" data-status="published">
+              <div class="pub-meta"><span class="badge b-published">Journal</span><span class="venue">Sensors, vol. 20, 2020</span><span class="area-tag" style="--c: var(--early)">Deep Learning</span></div>
+              <h4>One-Shot Learning for Partial Discharge Diagnosis Using Ultra-High-Frequency Sensor in Gas-Insulated Switchgear</h4>
+              <p class="authors">Vo-Nguyen Tuyet-Doan, <strong class="me">The-Duong Do</strong>, Ngoc-Diem Tran-Thi, Young-Woo Youn, Yong-Hwa Kim</p>
+            </article>
+          </div>
+
+          <!-- Under review -->
+          <div class="pub-group" data-group="review">
+            <h3 class="group-head">Under review</h3>
+
+            <article class="pub" data-area="qml" data-status="review">
+              <div class="pub-meta"><span class="badge b-review">Under review</span><span class="venue">ICLR 2027</span><span class="area-tag" style="--c: var(--qml)">Quantum ML</span></div>
+              <h4>Finite-Shot Quantum Federated Learning: Trajectory-Dependent Update Discrepancies and Nonconvex Convergence under Proximal Dynamics</h4>
+              <p class="authors"><strong class="me">Duong The Do</strong>, Duong Tung Nguyen</p>
+              <p class="pub-links"><a href="https://doi.org/10.5281/zenodo.24088971">Preprint (Zenodo)</a></p>
+            </article>
+
+            <article class="pub" data-area="qml" data-status="review">
+              <div class="pub-meta"><span class="badge b-review">Under review</span><span class="venue">AISTATS 2027</span><span class="area-tag" style="--c: var(--qml)">Quantum ML</span></div>
+              <h4>From Robust Aggregation to Client Admission: Variational Quantum Trust Ranking under Partial Participation and Honest-Selection Bias</h4>
+              <p class="authors"><strong class="me">Duong The Do</strong>, Duong Tung Nguyen</p>
+              <p class="pub-links"><a href="https://doi.org/10.5281/zenodo.24058093">Preprint (Zenodo)</a></p>
+            </article>
+
+            <article class="pub" data-area="qml" data-status="review">
+              <div class="pub-meta"><span class="badge b-review">Under review</span><span class="venue">AISTATS 2027</span><span class="area-tag" style="--c: var(--qml)">Quantum ML</span></div>
+              <h4>Quantum Natural Muon for Structured Variational Quantum Optimization</h4>
+              <p class="authors"><strong class="me">Duong The Do</strong>, Duong Tung Nguyen</p>
+              <p class="pub-links"><a href="https://arxiv.org/abs/2611.10105">arXiv</a></p>
+            </article>
+
+            <article class="pub" data-area="qml" data-status="review">
+              <div class="pub-meta"><span class="badge b-review">Under review</span><span class="venue">AISTATS 2027</span><span class="area-tag" style="--c: var(--qml)">Quantum ML</span></div>
+              <h4>Adaptive Low-Rank Quantum Kernel Acquisition under Finite-Shot Measurements: Perturbation Guarantees for QSVMs</h4>
+              <p class="authors"><strong class="me">Duong The Do</strong>, Duong Tung Nguyen</p>
+              <p class="pub-links"><a href="https://arxiv.org/abs/2611.03777">arXiv</a></p>
+            </article>
+
+            <article class="pub" data-area="qml" data-status="review">
+              <div class="pub-meta"><span class="badge b-review">Under review</span><span class="venue">AAMAS 2027</span><span class="area-tag" style="--c: var(--qml)">Quantum ML</span></div>
+              <h4>Entanglement-Assisted Strategic Teaching by a Distributed Follower in Repeated Stackelberg Games</h4>
+            </article>
+
+            <article class="pub" data-area="qml" data-status="review">
+              <div class="pub-meta"><span class="badge b-review">Under review</span><span class="venue">AAMAS 2027</span><span class="area-tag" style="--c: var(--qml)">Quantum ML</span></div>
+              <h4>Robust Quantum-Mediated Bayesian Stackelberg Security Games</h4>
+            </article>
+
+            <article class="pub" data-area="qml" data-status="review">
+              <div class="pub-meta"><span class="badge b-review">Under review</span><span class="venue">AAMAS 2027</span><span class="area-tag" style="--c: var(--qml)">Quantum ML</span></div>
+              <h4>Certifying Entanglement Advantage in Decentralized Stackelberg Security Games</h4>
+            </article>
+
+            <article class="pub" data-area="qml" data-status="review">
+              <div class="pub-meta"><span class="badge b-review">Under review</span><span class="venue">2027</span><span class="area-tag" style="--c: var(--qml)">Quantum ML</span></div>
+              <h4>Distributionally Robust Quantum Kernel Learning for Visual Recognition under Finite-Shot Measurements</h4>
+            </article>
+
+            <article class="pub" data-area="qml" data-status="review">
+              <div class="pub-meta"><span class="badge b-review">Under review</span><span class="venue">ICASSP 2027</span><span class="area-tag" style="--c: var(--qml)">Quantum ML</span></div>
+              <h4>Compact Hybrid Quantum Feature Maps for Multimedia Quality-of-Experience Regression</h4>
+            </article>
+
+            <article class="pub" data-area="qml" data-status="review">
+              <div class="pub-meta"><span class="badge b-review">Under review</span><span class="venue">ICRA 2027</span><span class="area-tag" style="--c: var(--qml)">Quantum ML</span></div>
+              <h4>Q-RAMP-R: Rate-Constrained Value-Aware Communication for Multi-Robot Active Quantum Sensing</h4>
+            </article>
+
+            <article class="pub" data-area="net" data-status="review">
+              <div class="pub-meta"><span class="badge b-review">Under review</span><span class="venue">IEEE/ACM Transactions on Networking</span><span class="area-tag" style="--c: var(--net)">Quantum Networking</span></div>
+              <h4>SafeER: Safety-First Learning-Augmented Entanglement Routing under Fidelity Uncertainty</h4>
+            </article>
+
+            <article class="pub" data-area="net" data-status="review">
+              <div class="pub-meta"><span class="badge b-review">Under review</span><span class="venue">IEEE/ACM Transactions on Networking</span><span class="area-tag" style="--c: var(--net)">Quantum Networking</span></div>
+              <h4>Cross-Plane Entanglement Orchestration with Pending Quantum Resources over Wireless Control Channels</h4>
+            </article>
+
+            <article class="pub" data-area="net" data-status="review">
+              <div class="pub-meta"><span class="badge b-review">Under review</span><span class="venue">IEEE QCNC 2027</span><span class="area-tag" style="--c: var(--net)">Quantum Networking</span></div>
+              <h4>Temporal Encoding and Optimization in Variational Quantum Forecasting for Quantum-Network Links</h4>
+            </article>
+
+            <article class="pub" data-area="net" data-status="review">
+              <div class="pub-meta"><span class="badge b-review">Under review</span><span class="venue">IEEE QCNC 2027</span><span class="area-tag" style="--c: var(--net)">Quantum Networking</span></div>
+              <h4>Risk-Aware Entanglement Scheduling with Statistically Certified Policy Updates</h4>
+            </article>
+
+            <article class="pub" data-area="net" data-status="review">
+              <div class="pub-meta"><span class="badge b-review">Under review</span><span class="venue">ACC 2027</span><span class="area-tag" style="--c: var(--net)">Quantum Networking</span></div>
+              <h4>Drain-Preserving Adaptive Source-Admission Control for Communication-Constrained Quantum Entanglement Processing Networks</h4>
+            </article>
+
+            <article class="pub" data-area="agent" data-status="review">
+              <div class="pub-meta"><span class="badge b-review">Under review</span><span class="venue">IEEE JSAS</span><span class="area-tag" style="--c: var(--agent)">Agentic AI</span></div>
+              <h4>Communication-Aware Agentic Multi-Source Tracking with Hybrid Quantum–Classical Multi-Agent Learning</h4>
+            </article>
+
+            <article class="pub" data-area="agent" data-status="review">
+              <div class="pub-meta"><span class="badge b-review">Under review</span><span class="venue">IEEE Transactions on Cloud Computing</span><span class="area-tag" style="--c: var(--agent)">Agentic AI</span></div>
+              <h4>Profit-Aware Agent Selection and Verification for Networked Agentic AI Services</h4>
+            </article>
+
+            <article class="pub" data-area="opt" data-status="review">
+              <div class="pub-meta"><span class="badge b-review">Under review</span><span class="venue">IEEE Transactions on Quantum Engineering</span><span class="area-tag" style="--c: var(--opt)">Optimization</span></div>
+              <h4>A Hybrid Quantum–Classical Column-and-Constraint Generation Framework with Certified Guarantees for Two-Stage Robust Optimization</h4>
+              <p class="authors"><strong class="me">Duong The Do</strong>, Jiaming Cheng, Duong Tung Nguyen</p>
+              <p class="pub-links"><a href="https://arxiv.org/abs/2609.13216">arXiv</a></p>
+            </article>
+          </div>
+
+          <!-- Preprints -->
+          <div class="pub-group" data-group="preprint">
+            <h3 class="group-head">Preprints</h3>
+
+            <article class="pub" data-area="qml" data-status="preprint">
+              <div class="pub-meta"><span class="badge b-preprint">Preprint</span><span class="venue">Research Square, 2026</span><span class="area-tag" style="--c: var(--qml)">Quantum ML</span></div>
+              <h4>NQ-SVM: Scalable Quantum Kernel Learning via Nyström-Based Support Vector Machines</h4>
+              <p class="authors"><strong class="me">Duong The Do</strong>, Srikanth Thudumu, Prem Prakash Jayaraman, Duong Tung Nguyen</p>
+            </article>
+
+            <article class="pub" data-area="opt" data-status="preprint">
+              <div class="pub-meta"><span class="badge b-preprint">Preprint</span><span class="venue">TechRxiv, 2026</span><span class="area-tag" style="--c: var(--opt)">Optimization</span></div>
+              <h4>Quantum-Assisted Benders’ Decomposition for Optimal Service Placement in Edge Computing</h4>
+              <p class="authors"><strong class="me">Duong The Do</strong>, Duong Tung Nguyen</p>
+            </article>
+
+            <article class="pub" data-area="opt" data-status="preprint">
+              <div class="pub-meta"><span class="badge b-preprint">Preprint</span><span class="venue">TechRxiv, 2026</span><span class="area-tag" style="--c: var(--opt)">Optimization</span></div>
+              <h4>Quantum-Assisted Computation for Nash Equilibrium in Bimatrix Games</h4>
+              <p class="authors"><strong class="me">Duong The Do</strong>, Duong Tung Nguyen</p>
+            </article>
+          </div>
+
+          <!-- In preparation -->
+          <div class="pub-group" data-group="progress">
+            <h3 class="group-head">In preparation</h3>
+
+            <article class="pub compact" data-area="qml" data-status="progress">
+              <div class="pub-meta"><span class="badge b-progress">In preparation</span><span class="area-tag" style="--c: var(--qml)">Quantum ML</span></div>
+              <h4>Communication-Efficient Distributed Quantum Natural-Gradient Optimization via Error-Feedback Compression</h4>
+            </article>
+            <article class="pub compact" data-area="qml" data-status="progress">
+              <div class="pub-meta"><span class="badge b-progress">In preparation</span><span class="area-tag" style="--c: var(--qml)">Quantum ML</span></div>
+              <h4>Outcome Resolution and Regret in Pure-State Quantum Measurement Bandits</h4>
+            </article>
+            <article class="pub compact" data-area="qml" data-status="progress">
+              <div class="pub-meta"><span class="badge b-progress">In preparation</span><span class="area-tag" style="--c: var(--qml)">Quantum ML</span></div>
+              <h4>Quantum Query Complexity of Strong Residuals in Monotone Stochastic Variational Inequalities</h4>
+            </article>
+            <article class="pub compact" data-area="qml" data-status="progress">
+              <div class="pub-meta"><span class="badge b-progress">In preparation</span><span class="area-tag" style="--c: var(--qml)">Quantum ML</span></div>
+              <h4>GeoQMoE: Geometric Quantum Mixtures of Experts via Irreducible Tensor Dynamics</h4>
+            </article>
+            <article class="pub compact" data-area="qml" data-status="progress">
+              <div class="pub-meta"><span class="badge b-progress">In preparation</span><span class="area-tag" style="--c: var(--qml)">Quantum ML</span></div>
+              <h4>The Information Complexity of Quantum Equilibrium Learning: Certification and Adaptive Support Discovery</h4>
+            </article>
+            <article class="pub compact" data-area="qml" data-status="progress">
+              <div class="pub-meta"><span class="badge b-progress">In preparation</span><span class="area-tag" style="--c: var(--qml)">Quantum ML</span></div>
+              <h4>The Price of Quantum Derivative Supervision: When Does Knowledge Distillation Pay Off under Finite Shots?</h4>
+            </article>
+            <article class="pub compact" data-area="qml" data-status="progress">
+              <div class="pub-meta"><span class="badge b-progress">In preparation</span><span class="area-tag" style="--c: var(--qml)">Quantum ML</span></div>
+              <h4>From Classical Quantization to Quantum Correlations: Communication-Constrained Estimation for Distributed Learning</h4>
+            </article>
+            <article class="pub compact" data-area="qml" data-status="progress">
+              <div class="pub-meta"><span class="badge b-progress">In preparation</span><span class="area-tag" style="--c: var(--qml)">Quantum ML</span></div>
+              <h4>Proximal Measurement Geometry in Quantum Optimization: Statistical Limits and Adaptive Algorithms</h4>
+            </article>
+            <article class="pub compact" data-area="qml" data-status="progress">
+              <div class="pub-meta"><span class="badge b-progress">In preparation</span><span class="area-tag" style="--c: var(--qml)">Quantum ML</span></div>
+              <h4>Quantum Laplace Spectral Multipliers for Semi-Supervised Graph Learning</h4>
+            </article>
+            <article class="pub compact" data-area="qml" data-status="progress">
+              <div class="pub-meta"><span class="badge b-progress">In preparation</span><span class="area-tag" style="--c: var(--qml)">Quantum ML</span></div>
+              <h4>Heterogeneous Low-Rank Tensor-Train Kernel Mixtures</h4>
+            </article>
+            <article class="pub compact" data-area="net" data-status="progress">
+              <div class="pub-meta"><span class="badge b-progress">In preparation</span><span class="area-tag" style="--c: var(--net)">Quantum Networking</span></div>
+              <h4>Beyond Rate and Fidelity: Potential-Shaped Online Entanglement Orchestration for Memory-Limited Quantum Networks</h4>
+            </article>
+            <article class="pub compact" data-area="net" data-status="progress">
+              <div class="pub-meta"><span class="badge b-progress">In preparation</span><span class="area-tag" style="--c: var(--net)">Quantum Networking</span></div>
+              <h4>Fidelity-Qualified Capacity and Queue Performance in Quantum Repeater Networks</h4>
+            </article>
+            <article class="pub compact" data-area="net" data-status="progress">
+              <div class="pub-meta"><span class="badge b-progress">In preparation</span><span class="area-tag" style="--c: var(--net)">Quantum Networking</span></div>
+              <h4>QuMob: Predictive Control of Perishable Entanglement over Mobile Free-Space Quantum Links</h4>
+            </article>
+            <article class="pub compact" data-area="agent" data-status="progress">
+              <div class="pub-meta"><span class="badge b-progress">In preparation</span><span class="area-tag" style="--c: var(--agent)">Agentic AI</span></div>
+              <h4>Learning When to Entangle: Shadow-Price Scheduling for Multi-Agent Active Visual Exploration</h4>
+            </article>
+            <article class="pub compact" data-area="agent" data-status="progress">
+              <div class="pub-meta"><span class="badge b-progress">In preparation</span><span class="area-tag" style="--c: var(--agent)">Agentic AI</span></div>
+              <h4>Adaptive Agent Collaboration for Agentic IoT Workflows: Accept, Verify, or Escalate?</h4>
+            </article>
+          </div>
+
+          <p class="empty" id="pub-empty" hidden>No papers match this combination. Try another filter.</p>
+        </div>
+      </section>
+
+      <!-- ============ EXPERIENCE & EDUCATION ============ -->
+      <section class="section" id="experience">
+        <div class="section-label"><span class="idx">05</span><h2>Experience &amp; Education</h2></div>
+        <div class="section-body">
+          <h3 class="sub-head first">Experience</h3>
+          <ol class="timeline">
+            <li>
+              <span class="tl-date">2021 – 2026</span>
+              <div class="tl-body">
+                <h4>Graduate Research Assistant <span class="org">School of ECEE, Arizona State University</span></h4>
+                <p class="tl-sub">Quantum ML and Mathematical Optimization</p>
+                <ul>
+                  <li>Developed QML and optimization methods involving variational quantum circuits, quantum federated learning, game theory, and stochastic and robust optimization.</li>
+                  <li>Investigated quantum–classical algorithms for distributed computing and resource allocation using QUBO/Ising formulations, ADMM, Benders decomposition, and mathematical programming.</li>
+                </ul>
+              </div>
+            </li>
+            <li>
+              <span class="tl-date">Jun – Sep 2025</span>
+              <div class="tl-body">
+                <h4>Quantum ML Research Intern <span class="org">Institute of Applied Artificial Intelligence and Robotics (IAAIR)</span></h4>
+                <p class="tl-sub">Quantum Support Vector Machines and Kernel Learning</p>
+                <ul>
+                  <li>Investigated scalable QSVMs using Nyström low-rank approximation of quantum kernel matrices, with an emphasis on reducing the computational cost of kernel-based QML.</li>
+                </ul>
+              </div>
+            </li>
+            <li>
+              <span class="tl-date">Jun – Sep 2023</span>
+              <div class="tl-body">
+                <h4>Quantum ML Research Intern <span class="org">QWorld / Quantumpedia · QIntern 2023</span></h4>
+                <p class="tl-sub">Quantum Machine Learning of Large Datasets</p>
+                <ul>
+                  <li>Built hybrid quantum–classical models for PCB defect segmentation, combining classical CNNs with quantum feature encoding and variational circuits.</li>
+                </ul>
+              </div>
+            </li>
+            <li>
+              <span class="tl-date">2019 – 2021</span>
+              <div class="tl-body">
+                <h4>Research Assistant <span class="org">ICT Lab, Myongji University</span></h4>
+                <p class="tl-sub">Deep Learning and Signal Processing</p>
+                <ul>
+                  <li>Developed CNN-based and semi-supervised methods for automotive FMCW radar environment recognition and interference mitigation.</li>
+                  <li>Studied representation learning and generative models (autoencoders, GANs) for radar and sensor data.</li>
+                </ul>
+              </div>
+            </li>
+          </ol>
+
+          <h3 class="sub-head">Education</h3>
+          <ol class="timeline">
+            <li>
+              <span class="tl-date">2021 – 2026</span>
+              <div class="tl-body">
+                <h4>Arizona State University <span class="org">Tempe, AZ</span></h4>
+                <p class="tl-sub">Doctoral studies in Electrical Engineering · GPA 4.0/4.0</p>
+                <p>Quantum ML, quantum algorithms, mathematical optimization, and distributed learning.</p>
+              </div>
+            </li>
+            <li>
+              <span class="tl-date">2021</span>
+              <div class="tl-body">
+                <h4>Myongji University <span class="org">Yongin, South Korea</span></h4>
+                <p class="tl-sub">M.Sc. in Electronics Engineering</p>
+                <p>Thesis: <em>Driving Environment Recognition for Autonomous Vehicles</em>.</p>
+              </div>
+            </li>
+            <li>
+              <span class="tl-date">2018</span>
+              <div class="tl-body">
+                <h4>Hanoi University of Science and Technology <span class="org">Hanoi, Vietnam</span></h4>
+                <p class="tl-sub">B.Eng. in Mechatronics Engineering (Honors Program)</p>
+              </div>
+            </li>
+          </ol>
+
+          <h3 class="sub-head">Talks</h3>
+          <ul class="talks">
+            <li><span class="talk-venue">LIONS, ASU · 2026</span><span><em>DRQKL: Distributionally Robust Quantum Kernel Learning via Low-Rank Nyström Approximation</em></span></li>
+            <li><span class="talk-venue">QC4MC, ASU · 2026</span><span><em>Quantum Machine Learning for Predicting Complex Rheological Behavior in DSCG Soft Materials</em></span></li>
+            <li><span class="talk-venue">INFORMS · 2023</span><span><em>Hybrid Classical–Quantum Benders Decomposition for Optimal Edge Network Design</em></span></li>
+            <li><span class="talk-venue">INFORMS · 2022</span><span><em>Leveraging Quantum Computing for Optimal Multi-Service Provisioning in Edge Computing</em></span></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ============ SERVICE & HONORS ============ -->
+      <section class="section" id="service">
+        <div class="section-label"><span class="idx">06</span><h2>Service &amp; Honors</h2></div>
+        <div class="section-body">
+          <div class="service-grid">
+            <div class="service-card">
+              <h3 class="mini-head">Journal reviewer</h3>
+              <ul class="plain">
+                <li>IEEE Transactions on Mobile Computing</li>
+                <li>IEEE Internet of Things Journal</li>
+                <li>IEEE Control Systems Letters</li>
+                <li>IEEE Access</li>
+                <li>Energy Conversion and Economics</li>
+              </ul>
+            </div>
+            <div class="service-card">
+              <h3 class="mini-head">Conference reviewer</h3>
+              <ul class="plain">
+                <li>AAMAS 2027</li>
+                <li>IEEE INFOCOM 2026</li>
+                <li>IEEE GLOBECOM 2026</li>
+                <li>IEEE SECON 2024, 2026</li>
+                <li>IEEE ISGT NA 2023 · IEEE ISGT 2022</li>
+                <li>CSCML 2022 · ACM/IEEE SEC 2021 · IEEE ICCE 2020</li>
+              </ul>
+            </div>
+            <div class="service-card">
+              <h3 class="mini-head">Session chair</h3>
+              <p>INFORMS Annual Meeting 2022, <em>“Advanced Methods for Network Optimization and Analytics.”</em></p>
+            </div>
+          </div>
+
+          <h3 class="sub-head">Honors &amp; awards</h3>
+          <ul class="awards">
+            <li><span class="yr">2023</span>QWorld QIntern Best Presentation, Second Team</li>
+            <li><span class="yr">2023</span>Womanium Global Quantum Scholarship</li>
+            <li><span class="yr">2023</span>NSF Student Travel Grant</li>
+            <li><span class="yr">2022</span>ASU Outstanding Research Award</li>
+            <li><span class="yr">2021</span>Myongji University Research Honor Award</li>
+            <li><span class="yr">2019</span>BK21+ Scholarship</li>
+          </ul>
+
+          <h3 class="sub-head">Training</h3>
+          <ul class="tags">
+            <li>IBM Quantum Optimization &amp; QML</li><li>Qiskit Global Summer School 2023</li><li>QWorld QIntern 2023</li><li>Womanium Quantum Computing &amp; Information</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p>© <span id="year">2026</span> Duong T. Do · <a href="mailto:duongdo@asu.edu">duongdo@asu.edu</a></p>
+      <p class="muted">Hand-built with HTML &amp; CSS · Hosted on GitHub Pages · Updated December 2026</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
