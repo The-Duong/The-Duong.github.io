@@ -16,5 +16,5 @@ Personal academic website of Duong T. Do (Alex). It is plain HTML, CSS and JavaS
   - `data-status` is one of `published`, `review`, `preprint` or `progress`.
 
   The filter counts and the research-card counts update automatically.
-- **Add a photo:** save it as `assets/profile.jpg`, then swap the `<div class="avatar">` block near the top of `index.html` for the `<img>` tag shown in the comment above it.
+- **Change the photo:** replace `assets/profile.jpg` with a square image. About 480×480 px works well.
 - **Publish changes:** commit and push to `main`. GitHub Pages redeploys in about a minute.

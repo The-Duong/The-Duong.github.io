@@ -152,7 +152,7 @@ ul, ol { margin: 0; padding: 0; }
 .hero-inner { display: grid; grid-template-columns: 1.1fr 1fr; gap: 48px; align-items: center; }
 
 .avatar {
-  width: 84px; height: 84px; border-radius: 50%;
+  width: 116px; height: 116px; border-radius: 50%;
   display: grid; place-items: center; margin-bottom: 22px;
   background: linear-gradient(135deg, var(--accent), var(--net));
   box-shadow: 0 0 0 4px var(--bg), 0 0 0 5px var(--rule);
